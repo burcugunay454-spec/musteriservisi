@@ -1,0 +1,136 @@
+# Müşteri Servisi
+
+> Evdeki beyaz eşyaların haftalık bakımı, sık arızalar, onarım kararı ve ücret bilgisi. Anlaşılır dille bağımsız beyaz eşya teknik servisi.
+
+Müşteri Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+# Ev işi, makineler çalıştığında kolaydır
+
+Buzdolabından kurutma makinesine, evin yükünü taşıyan cihazların bakımı ve onarımı için anlaşılır bir dil kullanıyoruz. Ne olduğunu bilin, sonra karar verin.
+Bize ulaşın Cihazları görün Bağımsız özel teknik servisiz; hiçbir üreticinin müşteri hizmetleri veya yetkili servisi değiliz.
+
+## Önce dinlemek
+
+Bir makinenin bozulduğunu en iyi onu her gün kullanan kişi fark eder. Sesin değiştiğini, suyun geç ısındığını, kapağın eskisi gibi kapanmadığını siz duyarsınız.
+Bu yüzden işe sizin anlattıklarınızla başlıyoruz. Teknik terimleri gündelik karşılıklarıyla söylüyor, bir parçanın neden değişmesi gerektiğini cihazın başında gösteriyoruz. Değişmesi gerekmiyorsa onu da söylüyoruz.
+
+## Evin haftalık ritmi
+
+Her güne birkaç dakikalık tek bir iş. Yedi gün sonunda bütün cihazlar elden geçmiş olur.
+Pazartesi Çamaşır makinesinin körüğünü kuru bezle silin.
+Salı Deterjan çekmecesini çıkarıp yıkayın.
+Çarşamba Bulaşık makinesinin alt filtresini durulayın.
+Perşembe Buzdolabında tarihi geçenleri ayırın, rafı silin.
+Cuma Fırının camını soğukken temizleyin.
+Cumartesi Kurutma makinesinin tüy filtresini boşaltın.
+Pazar Kapakları aralık bırakın, makineler havalansın.
+
+## Cihaz cihaz, yakından
+
+Kapağın arkasında ne olduğunu görmek, yapılan işi anlamayı kolaylaştırır.
+
+### Çamaşır makinesi
+
+Yıkamanın sonunda suyun kalması, sıkmada yürümesi veya kötü koku bırakması en sık duyulan üç şikâyettir.
+Koku çoğunlukla düşük sıcaklıkta sürekli yıkamadan gelir; ayda bir boş ve sıcak program iyi gelir.
+
+### Buzdolabı
+
+Soğutma, kompresör kadar hava dolaşımına da bağlıdır. Ağzına kadar dolu rafta soğuk hava yol bulamaz.
+Ölçüm aletiyle yapılan kontrol, elektrik kaynaklı sorunu soğutma devresinden ayırır.
+
+### Bulaşık makinesi
+
+Filtrede biriken kırıntı suyun dönüşünü yavaşlatır, tabaklarda kumlu bir his bırakır.
+Filtre temizse sıra püskürtme kollarına ve suyun ısınıp ısınmadığına gelir.
+
+### Fırın
+
+Kekin bir yanı yanıp öbür yanı çiğ kalıyorsa fan ya da ısıtıcılardan biri görevini yapmıyor olabilir.
+Isıtıcıya dokunmak elektrik çarpması riski taşır; fişi çekmeden arka kapağı açmayın.
+
+## Siz deneyin, gerisini bırakın
+
+### Güvenle deneyebilirsiniz
+
+Filtre ve çekmece temizliği
+Musluk ve hortumun gözle kontrolü
+Cihazın ayaklarını zemine göre ayarlamak
+Çocuk kilidini ve gecikmeli başlatmayı kapatmak
+
+### Teknisyene bırakın
+
+Arka veya alt kapağı açmayı gerektiren işler
+Isıtıcı, motor ve kart bağlantıları
+Soğutma gazı ile ilgili her işlem
+Yineleyen sigorta atması
+
+## Randevu gününün akışı
+
+Kapıda
+Gelen kişi adını ve hangi randevu için geldiğini söyler.
+Başlarken
+Şikâyetinizi bir kez de cihazın başında anlatırsınız.
+Kontrol
+Nedeni bulunur ve size gösterilir.
+Karar
+Yapılacak iş ve toplam tutar söylenir. İsterseniz düşünmek için zaman alırsınız.
+Bitiş
+Cihaz çalıştırılır, çevresi toplanır, belge verilir.
+
+## Ücret konuşması
+
+Arızayı görmeden verilen fiyat ya eksik ya fazla olur. Bu yüzden tutarı kontrolden sonra, onarımdan önce söylüyoruz.
+Kontrol veya yol ücreti alınacaksa bunu kapıda değil, randevu verilirken öğrenirsiniz. Onaylamadığınız bir işlem faturanıza yansımaz.
+
+## Küçük servis sözlüğü
+
+Servis formunda göreceğiniz sözcüklerin gündelik karşılıkları.
+Körük
+Çamaşır makinesinin kapağındaki esnek lastik halka.
+
+Rezistans
+Suyu ya da havayı ısıtan tel.
+
+Defrost
+Buzdolabının kendi buzunu eritme işlemi.
+
+NTC
+Sıcaklığı ölçen küçük sensör.
+
+Presostat
+Su seviyesini algılayan anahtar.
+
+Kondanser
+Isıyı dışarı veren borulu bölüm; tozlanınca verim düşer.
+
+## Garantiniz sürüyorsa
+
+Önce üreticinin yetkili servisini arayın; ücretsiz onarım hakkınız olabilir. Biz üreticilerden bağımsız çalışırız, onların adına işlem yapmayız ve garanti kapsamında hizmet vermeyiz.
+
+## Sık gelen sorular
+
+Müşteri Servisi adı bir markayı mı temsil ediyor?
+Hayır. Sitenin adı müşteriye verilen servisi anlatır. Hiçbir üreticinin müşteri hizmetleri birimi değiliz.
+
+Eski bir cihaz için gelmeye değer mi?
+Yaş tek başına ölçü değildir. Parçası bulunabilen ve gövdesi sağlam bir cihaz onarılabilir; kontrol sonrası açıkça söylenir.
+
+Onarım sırasında evde bulunmam gerekir mi?
+Evet, sizin ya da kararı verebilecek bir yetişkinin bulunması gerekir. Çünkü onayınız olmadan işleme başlanmaz.
+
+Aynı arıza yinelerse ne yapmalıyım?
+Size verilen belgeyle bize ulaşın. Belgedeki kayıt, önce yapılan işin kontrol edilmesini sağlar. Yasal tüketici haklarınız saklıdır.
+
+Hangi bölgelere geliniyor?
+İlçenizi ilettiğinizde hizmet verilip verilmediği randevudan önce söylenir.
+
+## Anlatın, dinleyelim
+
+Cihazınızı, şikâyetinizi ve ilçenizi söylemeniz yeterli. Kart bilgisi ya da şifre istenmez.
+
+Telefon
+Numara eklenecek
+
+WhatsApp
+Numara eklenecek

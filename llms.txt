@@ -1,0 +1,36 @@
+# Müşteri Servisi
+
+> Evdeki beyaz eşyaların haftalık bakımı, sık arızalar, onarım kararı ve ücret bilgisi. Anlaşılır dille bağımsız beyaz eşya teknik servisi.
+
+Müşteri Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+
+## Sayfalar
+
+- [Ana sayfa](https://musteriservisi.com.tr/): Beyaz Eşya Bakım ve Onarımı, Anlaşılır Dille | Müşteri Servisi
+- [Hakkımızda](https://musteriservisi.com.tr/hakkimizda.html)
+- [Gizlilik ve KVKK Aydınlatma Metni](https://musteriservisi.com.tr/gizlilik.html)
+- [Çerez Politikası](https://musteriservisi.com.tr/cerez-politikasi.html)
+- [Hizmet Koşulları](https://musteriservisi.com.tr/hizmet-kosullari.html)
+
+## Ana sayfadaki konular
+
+- Önce dinlemek
+- Evin haftalık ritmi
+- Cihaz cihaz, yakından
+- Siz deneyin, gerisini bırakın
+- Randevu gününün akışı
+- Ücret konuşması
+- Küçük servis sözlüğü
+- Garantiniz sürüyorsa
+- Sık gelen sorular
+- Anlatın, dinleyelim
+
+## Sık sorulanlar
+
+- Müşteri Servisi adı bir markayı mı temsil ediyor?
+- Eski bir cihaz için gelmeye değer mi?
+- Onarım sırasında evde bulunmam gerekir mi?
+- Aynı arıza yinelerse ne yapmalıyım?
+- Hangi bölgelere geliniyor?
+
+Tam metin: https://musteriservisi.com.tr/llms-full.txt
