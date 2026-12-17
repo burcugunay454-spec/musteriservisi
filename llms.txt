@@ -1,12 +1,14 @@
 # Müşteri Servisi
 
-> Evdeki beyaz eşyaların haftalık bakımı, sık arızalar, onarım kararı ve ücret bilgisi. Anlaşılır dille bağımsız beyaz eşya teknik servisi.
+> Ankara içinde çamaşır, bulaşık makinesi, buzdolabı, fırın, kombi ve klima için yerinde onarım. Ücret işlemden önce söylenir. Bağımsız özel teknik servis.
 
 Müşteri Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
+Telefon: 0312 276 24 20
+
 ## Sayfalar
 
-- [Ana sayfa](https://musteriservisi.com.tr/): Beyaz Eşya Bakım ve Onarımı, Anlaşılır Dille | Müşteri Servisi
+- [Ana sayfa](https://musteriservisi.com.tr/): Ankara Beyaz Eşya, Kombi ve Klima Servisi | Müşteri Servisi
 - [Hakkımızda](https://musteriservisi.com.tr/hakkimizda.html)
 - [Gizlilik ve KVKK Aydınlatma Metni](https://musteriservisi.com.tr/gizlilik.html)
 - [Çerez Politikası](https://musteriservisi.com.tr/cerez-politikasi.html)
@@ -14,23 +16,23 @@ Müşteri Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin 
 
 ## Ana sayfadaki konular
 
-- Önce dinlemek
-- Evin haftalık ritmi
-- Cihaz cihaz, yakından
-- Siz deneyin, gerisini bırakın
-- Randevu gününün akışı
-- Ücret konuşması
-- Küçük servis sözlüğü
-- Garantiniz sürüyorsa
-- Sık gelen sorular
-- Anlatın, dinleyelim
+- Ankara'da servis verdiğimiz cihazlar
+- Ankara içinde randevu
+- Aramadan onarıma dört adım
+- Siz deneyin, gerisini bize bırakın
+- Fiyat, arızayı gördükten sonra konuşulur
+- Servis formundaki sözcükler
+- Garantiniz sürüyorsa önce üreticiyi arayın
+- Sık sorulanlar
+- Cihazınızı ve ilçenizi söyleyin, randevuyu planlayalım
 
 ## Sık sorulanlar
 
-- Müşteri Servisi adı bir markayı mı temsil ediyor?
+- Müşteri Servisi bir markanın servisi mi?
+- Ankara'nın hangi ilçelerine geliyorsunuz?
 - Eski bir cihaz için gelmeye değer mi?
 - Onarım sırasında evde bulunmam gerekir mi?
-- Aynı arıza yinelerse ne yapmalıyım?
-- Hangi bölgelere geliniyor?
+- Randevuyu iptal edebilir miyim?
+- Aynı arıza tekrar ederse ne yapmalıyım?
 
 Tam metin: https://musteriservisi.com.tr/llms-full.txt
