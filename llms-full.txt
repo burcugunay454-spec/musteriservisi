@@ -1,8 +1,8 @@
-# Müşteri Servisi
+# Anka Bölge Servis
 
 > Ankara içinde çamaşır, bulaşık makinesi, buzdolabı, fırın, kombi ve klima için yerinde onarım. Ücret işlemden önce söylenir. Bağımsız özel teknik servis.
 
-Müşteri Servisi, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
+Anka Bölge Servis, bağımsız özel teknik servistir; herhangi bir üreticinin yetkili servisi, bayisi veya çağrı merkezi değildir.
 
 Telefon: 0312 276 24 20
 
@@ -18,7 +18,7 @@ Yapılan iş belgelenir
 
 Servis hattı Ara: 0312 276 24 20 Cihazı, belirtiyi ve ilçenizi söyleyin
 
-Müşteri Servisi bağımsız özel teknik servistir; herhangi bir üreticinin müşteri hizmetleri, yetkili servisi veya bayisi değildir.
+Anka Bölge Servis bağımsız özel teknik servistir; herhangi bir üreticinin müşteri hizmetleri, yetkili servisi veya bayisi değildir.
 
 01
 
@@ -191,8 +191,8 @@ Sorular
 
 Aradığınız yanıt burada yoksa hattı arayın.
 
-Müşteri Servisi bir markanın servisi mi?
-Hayır. Sitenin adı müşteriye verilen servisi anlatır. Hiçbir üreticinin müşteri hizmetleri, yetkili servisi veya bayisi değiliz.
+Anka Bölge Servis bir markanın servisi mi?
+Hayır. Anka Bölge Servis, Ankara'da çalışan bağımsız bir özel servistir. Hiçbir üreticinin müşteri hizmetleri, yetkili servisi veya bayisi değiliz.
 
 Ankara'nın hangi ilçelerine geliyorsunuz?
 Ankara içinde randevu veriyoruz. İlçenizi ilettiğinizde hizmet verilip verilmediği randevudan önce söylenir.
